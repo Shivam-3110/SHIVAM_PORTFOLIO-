@@ -1,4 +1,4 @@
-# Ekta Mishra Portfolio
+# Shivam Tripathi Portfolio
 
 A single-page MERN portfolio with Home, About, Projects, and Contact sections stacked for scrolling and linked from the sticky navbar, plus an environment-credential-protected admin area. Profile, education, projects, contact messages, and resume metadata are stored in MongoDB. Resume PDFs are stored locally under `server/uploads`.
 
