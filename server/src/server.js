@@ -16,10 +16,9 @@ if (missing.length) {
 const app = express();
 
 const allowedOrigins = [
-  
-'shivam-portfolio-ep1ra72cq-victus23.vercel.app',
-'shivam-portfolio-one-rust.vercel.app',
-  'http://localhost:5173'
+  'http://localhost:5173',
+'https://shivam-portfolio-one-rust.vercel.app',
+'https://shivam-portfolio-rj86gnnms-victus23.vercel.app'
 ];
 
 app.use(cors({
