@@ -18,8 +18,7 @@ const app = express();
 const allowedOrigins = [
   
 'shivam-portfolio-ep1ra72cq-victus23.vercel.app',
-  'shivam-portfolio-one-rust.vercel.app',
-  'shivam-portfolio-ggmxl8xcj-victus23.vercel.app',
+'shivam-portfolio-one-rust.vercel.app',
   'http://localhost:5173'
 ];
 
