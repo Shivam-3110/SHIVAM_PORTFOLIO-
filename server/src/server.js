@@ -20,9 +20,9 @@ const allowedOrigins = [
 'https://shivam-portfolio-one-rust.vercel.app',
 'https://shivam-portfolio-rj86gnnms-victus23.vercel.app'
 ];
-
+/*
 app.use(cors({
-  origin(origin, callback) {
+   origin(origin, callback) {
     if (!origin || allowedOrigins.includes(origin)) {
       callback(null, true);
     } else {
@@ -30,6 +30,28 @@ app.use(cors({
     }
   },
   credentials: true
+})); */
+
+app.use(cors({
+  origin: function (origin, callback) {
+    if (!origin || allowedOrigins.includes(origin)) {
+      return callback(null, true);
+    }
+
+    console.log('Blocked by CORS:', origin);
+    return callback(null, false);
+  },
+  credentials: true,
+  methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
+  allowedHeaders: ['Content-Type', 'Authorization']
+}));
+
+// Explicitly handle preflight requests
+app.options(/.*/, cors({
+  origin: allowedOrigins,
+  credentials: true,
+  methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
+  allowedHeaders: ['Content-Type', 'Authorization']
 }));
 
 app.disable('x-powered-by');
