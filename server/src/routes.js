@@ -94,6 +94,7 @@ router.post('/admin/login', loginLimit, [
   }
   res.cookie(COOKIE_NAME, createAdminToken(), cookieOptions());
   res.json({ message: 'Signed in.' });
+  console.log(COOKIE_NAME)
 });
 
 router.use('/admin', requireAdmin);
