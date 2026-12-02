@@ -32,7 +32,8 @@ const app = express();
 const allowedOrigins = [
   'http://localhost:5173',
   'https://shivam-portfolio-one-rust.vercel.app',
-  'https://shivam-portfolio-rj86gnnms-victus23.vercel.app'
+  'https://shivam-portfolio-rj86gnnms-victus23.vercel.app',
+  ...(process.env.CLIENT_ORIGIN ? [process.env.CLIENT_ORIGIN.replace(/\/$/, '')] : [])
 ];
 
 const corsOptions = {
